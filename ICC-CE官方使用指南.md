@@ -1,13 +1,81 @@
 # ICC CE官方使用指南
-尊敬的用户您好，欢迎使用ICC CE，本教程适用于从未接触过ICC CE系列批注软件的新手或者是还在使用老版本的用户，教程将详细讲述应当如何正确使用ICC CE来避免一些问题，我们会对内容进行分区说明，以下是温馨提示：
-1. 本软件适用于win7及以上版本，且需要安装.NET Framework4.7.2，如遇win7无法安装.NTE Framework4.7.2请安装Windows6.1-KB3033929-x64
-> Windows6.1-KB3033929-x64：
-> https://www.microsoft.com/zh-CN/download/details.aspx?id=46078
+尊敬的用户您好，欢迎使用 ICC CE，本教程适用于从未接触过 ICC CE 系列批注软件的新手或者是还在使用老版本的用户，教程将详细讲述应当如何正确使用 ICC CE 来避免一些问题，我们会对内容进行分区说明，以下是温馨提示：  
+1. 本软件适用于 Windows7 及以上版本，且需要安装 `.NET Framework4.7.2`，如遇 win7 无法安装 `.NET Framework4.7.2` 请安装 `Windows6.1-KB3033929-x64`（需要 Windows 7 Sp1）。  
 
-> .NET Framework4.7.2:
-> https://dotnet.microsoft.com/zh-cn/download/dotnet-framework/net472
-2. 如遇问题请至ICC CE GitHub issues分区：
-https://github.com/InkCanvasForClass/community/issues
-3. 您既然已经看到了本教程，我们相信您拥有一定的知识查找能力，我们相信您可以找到我们其他的相关链接，这里就不再一一展示
-## 设置区：
+> Windows6.1-KB3033929-x64：  
+> https://www.microsoft.com/zh-CN/download/details.aspx?id=46078  
+>
+> .NET Framework4.7.2:  
+> https://dotnet.microsoft.com/zh-cn/download/dotnet-framework/net472  
+> 
+> <img src="https://s3.hedgedoc.org/hd1-demo/uploads/7aeb6878-38c8-4b5e-b27e-0461ec5a29d2.png" alt="详细操作2" style="width: 75%; box-shadow: 0 8px 32px rgba(0,0,0,0.25);">
 
+> 如果您尝试下载失败，可尝试下载离线安装包  
+> https://dotnet.microsoft.com/zh-cn/download/dotnet-framework/thank-you/net472-offline-installer  
+> 
+> <img src="https://s3.hedgedoc.org/hd1-demo/uploads/bebd2bf2-f95b-4f9a-8bf5-ea20e8114ae2.png" alt="详细操作1" style="width: 75%; box-shadow: 0 8px 32px rgba(0,0,0,0.25);">   
+
+2. 如遇问题请至ICC CE GitHub issues分区：  
+https://github.com/InkCanvasForClass/community/issues  
+3. 您既然已经看到了本教程，我们相信您拥有一定的知识查找能力，我们相信您可以找到我们其他的相关链接，这里就不再一一展示。  
+## 设置区：  
+首先，请在软件主页面找到```工具```选项，然后点击里面的```设置```选项，然后，你可以看见设置界面如图所示：  
+
+<img src="https://s3.hedgedoc.org/hd1-demo/uploads/9cc068a1-5186-436a-af5f-1213794c9b29.png" alt="设置界面" style="width: 50%; box-shadow: 0 8px 32px rgba(0,0,0,0.25);">
+
+
+
+### 有关启动的相关设置：  
+在```启动```分区，您可以找到，有关自动更新与窗口无焦点化的相关选项。  
+> 本软件提供两个更新通道，分别是稳定版和测试版，稳定版提供可靠更新，测试版提供新功能抢先体验，可以按需选择更新通道。  
+::: info
+如果更新时遇到问题请尝试使用**版本修复**功能，如果当前版本存在问题可以尝试使用**历史版本回滚**功能进行回滚。   
+::: 
+
+::: warning
+窗口无焦点化可能导致**部分置顶问题**，请用户决定是否使用。   
+::: 
+
+### 有关画板和墨迹的相关设置：  
+在```画板和墨迹```分区，您可以看到有关于画板设置的相关选项。  
+> 1. 如果您触摸时发现光标不显示，请尝试打开**光标显示**功能；  
+> 2. 如果您的设备存在压感问题，请尝试打开**屏蔽压感**功能；  
+> 3. 推荐启用**退出画板模式后隐藏墨迹**可以提升使用体验。  
+> 
+> 
+::: info
+如果您不清楚您在做什么时，该分区中除**橡皮大小**及**上述推荐操作**之外的设置**不推荐修改**，否则可能会影响软件的使用体验。
+::: 
+::: warning
+**插入图片**功能目前存在一点问题，请用户酌情调整设置  
+::: 
+
+### 有关手势的相关设置：  
+在```手势```分区，您可以看到有关于软件手势的有关选项。  
+> 1.双指移动功能默认启用，如果您不需要请关闭；  
+> 2.如果您发生了触摸使用过程中，批注变为橡皮且切换不回去的情况，请关闭手掌擦功能。  
+
+### 有关墨迹纠正的相关设置  
+在```墨迹纠正```分区，您可以看到有关于墨迹识别与直线自动拉直的有关选项。  
+> 如果您认为自动拉直的判定过于严苛，请**适当调高**自动拉直的灵敏度。  
+:::info
+如果您不需要**墨迹纠正**功能请关闭此项，此项可能会给您的计算机带来额外的性能开支。
+:::
+
+### 有关崩溃后操作的相关设置：  
+在```崩溃处理```分区，您可以看到有关于软件遇到崩溃采取的措施的有关选项。  
+::: success
+推荐启用此功能，以降低您在使用过程中的**异常崩溃**带来的影响。  
+:::
+
+### 有关于PPT联动的相关设置
+在```PPT联动```分区，您可以看到有关于软件与演示文稿联动的有关选项。
+> 1.你可以在此处修改您的翻页控件的位置与颜色以及是否显示页码
+> 2.您可以在此设置使用幻灯片放映时的相关手势
+:::danger
+不建议**WPS**与**PowerPoint**一同使用，可能导致软件不稳定，如果您非要一起使用的话请参考下面的提示。
+:::
+
+:::info
+如果你发现PPT在使用时OfficeCOM损坏导致软件无法进行PPT联动时请参考这个[链接，点击此处以跳转](https://www.inkeys.top/tutorial/ppt-com.html)。
+:::
