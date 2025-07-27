@@ -152,6 +152,7 @@ https://github.com/InkCanvasForClass/community/issues
 
 ## 功能区：  
 这里将会引导您使用软件的一些功能。  
+
 ### 初始状态  
 当你打开软件时您会看到一个浮动栏，本区域将向您介绍浮动栏上部分功能是如何使用的：  
 
@@ -218,6 +219,10 @@ https://github.com/InkCanvasForClass/community/issues
 
 1. 在左右两侧您可以看到翻页控件，该翻页控件可调，详情请参阅[【点此跳转】](#有关于PPT联动的相关设置)  
 
-2. 
+2. 在放映时您还可以看到相应的退出按钮用于结束放映
+
+
+
+
 
 
