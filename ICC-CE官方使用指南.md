@@ -190,10 +190,18 @@ https://github.com/InkCanvasForClass/community/issues
 
 ![白板模式](https://s3.hedgedoc.org/hd1-demo/uploads/d02d3f3b-6f65-4a0d-af56-1a89f0876cf7.png)
 
-1. 当您进入白板模式后您可以自行设置有关白板背景
+1. 当您进入白板模式后您可以自行设置有关白板背景颜色。
 
+![背景设置](https://s3.hedgedoc.org/hd1-demo/uploads/012f739d-4918-4170-b475-cc31b9b4000d.gif)
 
+2. 在白板模式可以使用手势对墨迹进行操作，也可以启用多指书写模式以此来支持多个手指同时书写。
 
+3. 您还可以使用插入图片功能将图片插入到白板。
+:::warning
+该功能目前存在问题，请您谨慎使用。
+:::
+
+4.您可以在此新增白板的页数和选择您要跳转到的白板页数。
 
 
 
