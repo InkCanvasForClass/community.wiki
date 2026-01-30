@@ -3,20 +3,22 @@
 ## 开始使用
 尊敬的用户您好，欢迎使用 ICC CE，本教程适用于从未接触过 ICC CE 系列批注软件的新手或者是还在使用老版本的用户，教程将详细讲述应当如何正确使用 ICC CE 来避免一些问题，我们会对内容进行分区说明，以下是温馨提示：  
 
-1. 本软件适用于 Windows7 及以上版本，且需要安装 `.NET Framework4.7.2`，如遇 win7 无法安装 `.NET Framework4.7.2` 请安装 `Windows6.1-KB3033929-x64`（需要 Windows 7 Sp1）。  
+1. 本软件适用于 Windows7 及以上版本，且需要安装 `.NET Framework4.7.2`，如遇 win7 无法安装 `.NET Framework4.7.2` 请安装 [`Windows6.1-KB3033929-x64`](https://www.microsoft.com/zh-CN/download/details.aspx?id=46078)（需要 Windows 7 Sp1）。  
 
-> Windows6.1-KB3033929-x64：  
-> https://www.microsoft.com/zh-CN/download/details.aspx?id=46078  
->
-> .NET Framework4.7.2:  
+<details>
+<summary>如何下载 .NET Framework 4.7.2 </summary>
+
+> .NET Framework 4.7.2:  
 > https://dotnet.microsoft.com/zh-cn/download/dotnet-framework/net472  
-
-<img src="https://github.com/user-attachments/assets/acdbddd6-7380-439b-a95e-1bdb156d9a4e" alt="详细操作2" style="width: 75%; box-shadow: 0 8px 32px rgba(0,0,0,0.25);">
-
+>
+> ![详细操作2](https://github.com/user-attachments/assets/acdbddd6-7380-439b-a95e-1bdb156d9a4e)
+>
 > 如果您尝试下载失败，可尝试下载离线安装包  
 > https://dotnet.microsoft.com/zh-cn/download/dotnet-framework/thank-you/net472-offline-installer  
+>
+> ![详细操作1](https://github.com/user-attachments/assets/1d2011be-4e1f-4b6e-af3d-db59aa81b90f)
 
-<img src="https://github.com/user-attachments/assets/1d2011be-4e1f-4b6e-af3d-db59aa81b90f" alt="详细操作1" style="width: 75%; box-shadow: 0 8px 32px rgba(0,0,0,0.25);">   
+</details>
 
 2. 如遇问题请至ICC CE GitHub issues分区：  
 https://github.com/InkCanvasForClass/community/issues  
@@ -26,28 +28,24 @@ https://github.com/InkCanvasForClass/community/issues
 ## 设置区：  
 首先，请在软件主页面找到```工具```选项，然后点击里面的```设置```选项，然后，你可以看见设置界面如图所示：  
 
-<img src="https://github.com/user-attachments/assets/abd32bf2-508a-4011-8ca5-4f77b89910a0" alt="设置界面" style="width: 50%; box-shadow: 0 8px 32px rgba(0,0,0,0.25);">
+![设置界面](https://github.com/user-attachments/assets/abd32bf2-508a-4011-8ca5-4f77b89910a0)
 
-:::success
-在这个区域，您会看到模式切换和新设置的相关按钮，这两个功能正在**开发中！**  
-:::
-
+> [!NOTE]
+> 在这个区域，您会看到模式切换和新设置的相关按钮，这两个功能正在**开发中！**  
 
 
 ### 有关启动的相关设置：  
 在```启动```分区，您可以找到，有关自动更新与窗口无焦点化和开机启动及软件启动时的操作的相关选项。  
 > 本软件提供两个更新通道，分别是稳定版和测试版，稳定版提供可靠更新，测试版提供新功能抢先体验，可以按需选择更新通道。
-::: info
-如果更新时遇到问题请尝试使用**版本修复**功能，如果当前版本存在问题可以尝试使用**历史版本回滚**功能进行回滚，回滚前会有暂停更新提示，需要用户选择是否暂停。   
-::: 
 
-::: info
-**窗口无焦点化**可能导致**部分置顶问题**，配合**窗口置顶**食用效果更佳。   
-::: 
+> [!TIP]
+> 如果更新时遇到问题请尝试使用**版本修复**功能，如果当前版本存在问题可以尝试使用**历史版本回滚**功能进行回滚，回滚前会有暂停更新提示，需要用户选择是否暂停。    
 
-::: info
-**窗口无边框**功能可以解决部分情况下wallpaper暂停的问题。   
-::: 
+> [!WARNING]  
+> **窗口无焦点化**可能导致**部分置顶问题**，配合**窗口置顶**食用效果更佳。    
+
+> [!TIP]  
+> **窗口无边框**功能可以解决部分情况下wallpaper暂停的问题。    
 
 ### 有关画板和墨迹的相关设置：  
 在```画板和墨迹```分区，您可以看到有关于画板设置的相关选项。  
@@ -57,37 +55,36 @@ https://github.com/InkCanvasForClass/community/issues
 > 4. 推荐启用```退出画板模式后隐藏墨迹```可以提升使用体验；  
 > 5. 您可以在```绘制圆的时候显示圆心位置```，直接打开对应选项开关即可；
 > 6. 新增的```墨迹渐隐```在批注子面板中快捷开启，此功能用于您想要让墨迹短暂显示在画布上。
-> 
-::: info
-如果您不清楚您在做什么时，该分区中除```橡皮大小```及**上述推荐操作**之外的设置**不推荐修改**，否则可能会影响软件的使用体验。
-::: 
-::: warning
-~~**插入图片**功能目前存在一点问题~~，请用户酌情调整设置。  
-::: 
+
+> [!IMPORTANT]  
+> 如果您不清楚您在做什么时，该分区中除```橡皮大小```及**上述推荐操作**之外的设置**不推荐修改**，否则可能会影响软件的使用体验。
+
+> [!WARNING]  
+> ~~**插入图片**功能目前存在一点问题~~，请用户酌情调整设置。   
 
 
 
 ### 有关手势的相关设置：  
 在```手势```分区，您可以看到有关于软件手势的有关选项。  
 > 1.```双指移动```功能默认启用，如果您不需要请关闭；  
-> ~~2.如果您发生了触摸使用过程中，批注变为橡皮且切换不回去的情况，请关闭手掌擦功能。~~
+> 2.~~如果您发生了触摸使用过程中，批注变为橡皮且切换不回去的情况，请关闭手掌擦功能。~~
 
 
 
 ### 有关墨迹纠正的相关设置  
 在```墨迹纠正```分区，您可以看到有关于墨迹识别与直线自动拉直的有关选项。  
 > 如果您认为自动拉直的判定过于严苛，请**适当调高**自动拉直的灵敏度。  
-:::info
-如果您不需要**墨迹纠正**功能请关闭此项，此项可能会给您的计算机带来额外的性能开支。
-:::
+
+> [!CAUTION]
+> 如果您不需要**墨迹纠正**功能请关闭此项，此项可能会给您的计算机带来额外的性能开支。
 
 
 
 ### 有关崩溃后操作的相关设置：  
 在```崩溃处理```分区，您可以看到有关于软件遇到崩溃采取的措施的有关选项。  
-::: tip
-推荐启用此功能，以降低您在使用过程中的**异常崩溃**带来的影响。  
-:::
+
+> [!TIP]
+> 推荐启用此功能，以降低您在使用过程中的**异常崩溃**带来的影响。  
 
 
 
@@ -101,18 +98,18 @@ https://github.com/InkCanvasForClass/community/issues
 > 6.**WPS支持**会影响**WPP进程查杀**功能，必须同时启用才能达到支持WPS较稳定联动的效果；
 > 7.开启**长按翻页支持**获得更好的翻页体验哦~；
 > 8.开启**点击翻页时跳过动画**功能可以打断翻页动画。
-:::danger
-不建议**WPS**与**PowerPoint**一同使用，可能导致软件不稳定，如果您使用时出现无法联动的情况的话请参考下面的提示。
-:::
-:::info
-如果在仅打开```WPS支持```时出现无法联动的现象，请尝试同时打开```PowerPoint支持```和```WPP进程查杀```。
-:::
-:::info
-如果你发现PPT在使用时OfficeCOM损坏导致软件无法进行PPT联动时请参考这个链接[【点击此处以跳转】](https://www.inkeys.top/tutorial/ppt-com.html)。  
-:::
-:::warning
-当前的PPT墨迹管理支持多开PPT，但是可能会出现一些意料之外的**墨迹管理问题**；当然，当前的**PPT按钮预览**会在您启用**显示页码按钮**后出现一定的向中偏移。
-:::
+
+> [!CAUTION]
+> 不建议**WPS**与**PowerPoint**一同使用，可能导致软件不稳定，如果您使用时出现无法联动的情况的话请参考下面的提示。
+
+> [!TIP]
+> 如果在仅打开```WPS支持```时出现无法联动的现象，请尝试同时打开```PowerPoint支持```和```WPP进程查杀```。
+
+> [!TIP]
+> 如果你发现PPT在使用时OfficeCOM损坏导致软件无法进行PPT联动时请参考[这个链接](https://www.inkeys.top/tutorial/ppt-com.html)。  
+
+> [!WARNING]
+> 当前的PPT墨迹管理支持多开PPT，但是可能会出现一些意料之外的**墨迹管理问题**；当然，当前的**PPT按钮预览**会在您启用**显示页码按钮**后出现一定的向中偏移。
 
 
 
